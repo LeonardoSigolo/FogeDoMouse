@@ -121,8 +121,6 @@ const salvaPosicaoEmoji = () => {
 const deleteTudo = () => {
   const todos = document.querySelectorAll(".isca");
 
-  if (todos.length <= 0);
-
   for (const atual of todos) {
     atual.remove();
   }
