@@ -4,14 +4,14 @@ Projeto front-end criado pra estudar e fixar conteúdo do curso de JavaScript e 
 
 ## Sobre o projeto
 
-Na tela aparece um emoji que sai correndo toda vez que o mouse chega perto, trocando de emoji aleatoriamente a cada fuga (a lista de emojis já existia desde o início do projeto). Apertando "q" você abre um overlay que te dá uma noção do tempo perdido tentando pegar o emoji.
+Na tela aparece um emoji que sai correndo toda vez que o mouse chega perto, trocando de emoji aleatoriamente a cada fuga. Apertando "q" você abre um overlay que te mostra quantas vezes tentou pegar o emoji.
 
 ## Funcionalidades
 
 - Elemento (isca) que detecta a posição do mouse e foge do cursor pela tela.
 - Troca de emoji aleatória a cada vez que a isca escapa.
 - Tecla "f" cria uma nova isca na tela, permitindo ter várias fugindo do mouse ao mesmo tempo.
-- Tecla "Backspace" remove a última isca criada (com uma animaçãozinha de saída).
+- Tecla "Backspace" remove a última isca criada (com uma animação de saída).
 - Tecla "c" remove todas as iscas da tela de uma vez.
 - Posição e emoji de cada isca são salvos no localStorage e restaurados automaticamente ao recarregar a página — ou seja, o jogo lembra quantas iscas você tinha e onde elas estavam.
 - Overlay (aberto com a tecla "q") mostrando quantas tentativas frustradas você já acumulou. Qualquer tecla fecha o overlay se ele já estiver aberto, e clicar fora dele também fecha.
